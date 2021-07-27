@@ -1,12 +1,16 @@
 commit rule을 정해보아요!
 
-`
-[MLA-{issueNumber}] issue Title
 
-/* commit message */
+***
 
-refs - issueURL
-`
+_[MLA-{issueNumber}] issue Title_
+
+_/* commit message */_
+
+_refs - issueURL_
+
+***
+
 
 1. commit message는 구체적으로 자세히 쓰기 
 2. 해당 commit에 대한 부가적인 정보등은 wiki에 작성 후 링크해주면 조아요~
